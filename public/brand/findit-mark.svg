@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 180" role="img" aria-labelledby="title desc">
+  <title id="title">FindIt symbol</title>
+  <desc id="desc">A winter-blue location pin containing a magnifying glass and a small package, with three discovery lines.</desc>
+  <defs>
+    <linearGradient id="pinGradient" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#0B2D5B"/>
+    </linearGradient>
+    <linearGradient id="lineGradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="35" y2="0">
+      <stop offset="0" stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#lineGradient)" stroke-width="8" stroke-linecap="round">
+    <path d="M5 67h25"/><path d="M1 87h29"/><path d="M5 107h25"/>
+  </g>
+  <path d="M105 9C66.3 9 35 40.3 35 79c0 46.6 70 94 70 94s70-47.4 70-94c0-38.7-31.3-70-70-70Z" fill="url(#pinGradient)"/>
+  <path d="M105 19c-33.1 0-60 26.9-60 60 0 3.5.3 6.8.9 10.1C50.5 60.8 75.2 39 105 39s54.5 21.8 59.1 50.1c.6-3.3.9-6.6.9-10.1 0-33.1-26.9-60-60-60Z" fill="#FFFFFF" opacity=".10"/>
+  <circle cx="98" cy="75" r="30" fill="#0B2D5B" fill-opacity=".28" stroke="#F8FBFF" stroke-width="9"/>
+  <path d="m120 97 23 23" fill="none" stroke="#F8FBFF" stroke-width="10" stroke-linecap="round"/>
+  <g fill="none" stroke="#F8FBFF" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m85 69 13-7 13 7-13 7-13-7Z"/>
+    <path d="M85 69v15l13 7 13-7V69"/>
+    <path d="M98 76v15"/>
+  </g>
+</svg>
