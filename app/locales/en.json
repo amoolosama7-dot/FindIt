@@ -99,5 +99,48 @@
     "copyFailed": "Automatic copy failed. Please copy the token manually.",
     "viewReport": "View Report",
     "createAnother": "Publish Another Report"
+  },
+  "details": {
+    "backHome": "Back to Home",
+    "referenceCode": "Reference Code",
+    "type": "Report Type",
+    "status": "Current Status",
+    "category": "Category",
+    "location": "Location",
+    "eventDate": "Date Lost or Found",
+    "description": "Description & Identifying Details",
+    "reporterName": "Reporter Name",
+    "contactInfo": "Contact Information",
+    "createdAt": "Published At",
+    "updatedAt": "Last Updated",
+    "notFoundTitle": "Report Not Found",
+    "notFoundMessage": "The requested report could not be found. Please check the ID or reference code and try again.",
+    "loadError": "Failed to load report details. Please try again later.",
+    "retry": "Retry"
+  },
+  "statusUpdate": {
+    "title": "Update Report Status",
+    "subtitle": "Enter the report's management token to change its status and add an optional note.",
+    "newStatus": "New Status",
+    "selectStatus": "Select new status",
+    "manageToken": "Management Token",
+    "manageTokenPlaceholder": "Enter your saved management token",
+    "note": "Note (Optional)",
+    "notePlaceholder": "e.g., Contacted the owner or handed over the item",
+    "submit": "Update Status",
+    "submitting": "Updating...",
+    "success": "Report status updated successfully.",
+    "terminalTitle": "Final Status",
+    "terminalMessage": "This report is in a final status and can no longer be changed.",
+    "errors": {
+      "tokenRequired": "Please enter the management token.",
+      "statusRequired": "Please select a new status.",
+      "noteTooLong": "Note must not exceed 500 characters.",
+      "badRequest": "Invalid status update input. Please review the fields.",
+      "forbidden": "Invalid management token. Please check your token and try again.",
+      "notFound": "Report not found.",
+      "conflict": "This status transition is not allowed.",
+      "generic": "Failed to update report status. Please try again."
+    }
   }
 }
