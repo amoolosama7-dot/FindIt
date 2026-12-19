@@ -5,15 +5,19 @@ import type {
   Item,
   ItemDetails,
   ItemFilters,
-  ItemStats
+  ItemStats,
+  ItemStatus,
+  UpdateItemStatusInput
 } from '../../shared/types/item'
 import { runInTransaction } from '../database/sqlite'
 import {
   createItem as insertItem,
   existsByReferenceCode,
   findItemByIdentifier,
+  findItemRecordByIdentifier,
   findItems,
-  getStats
+  getStats,
+  updateItemStatus
 } from '../repositories/itemRepository'
 import { createStatusHistory, findHistoryByItemId } from '../repositories/statusHistoryRepository'
 import { createAppError } from '../utils/validation'
@@ -21,6 +25,24 @@ import { createAppError } from '../utils/validation'
 const REFERENCE_ALPHABET = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'
 const REFERENCE_SUFFIX_LENGTH = 8
 const MAX_REFERENCE_GENERATION_ATTEMPTS = 10
+
+const ALLOWED_STATUS_TRANSITIONS: Record<ItemStatus, readonly ItemStatus[]> = {
+  open: ['in_progress', 'resolved', 'closed'],
+  in_progress: ['open', 'resolved', 'closed'],
+  resolved: [],
+  closed: []
+}
+
+function verifyManageToken(submittedToken: string, storedHashHex: string): boolean {
+  const submittedHash = crypto.createHash('sha256').update(submittedToken).digest()
+  const storedHash = Buffer.from(storedHashHex, 'hex')
+
+  if (submittedHash.length !== storedHash.length) {
+    return false
+  }
+
+  return crypto.timingSafeEqual(submittedHash, storedHash)
+}
 
 function generateReferenceCode(): string {
   let suffix = ''
@@ -110,4 +132,48 @@ export function getItemDetails(identifier: string | number): ItemDetails {
 
 export function getItemStats(): ItemStats {
   return getStats()
+}
+
+export function updateItemReportStatus(
+  identifier: string | number,
+  input: UpdateItemStatusInput
+): ItemDetails {
+  const record = findItemRecordByIdentifier(identifier)
+  if (!record) {
+    throw createAppError(404, 'ITEM_NOT_FOUND', 'Item not found')
+  }
+
+  if (!verifyManageToken(input.manage_token, record.manage_token_hash)) {
+    throw createAppError(403, 'INVALID_MANAGE_TOKEN', 'Invalid management token')
+  }
+
+  if (
+    record.status === input.status ||
+    !ALLOWED_STATUS_TRANSITIONS[record.status].includes(input.status)
+  ) {
+    throw createAppError(
+      409,
+      'INVALID_STATUS_TRANSITION',
+      `Cannot transition item status from ${record.status} to ${input.status}`
+    )
+  }
+
+  const now = new Date().toISOString()
+
+  runInTransaction(() => {
+    const updated = updateItemStatus(record.id, input.status, now)
+    if (!updated) {
+      throw createAppError(404, 'ITEM_NOT_FOUND', 'Item not found')
+    }
+
+    createStatusHistory({
+      item_id: record.id,
+      from_status: record.status,
+      to_status: input.status,
+      note: input.note ?? null,
+      created_at: now
+    })
+  })
+
+  return getItemDetails(record.id)
 }
