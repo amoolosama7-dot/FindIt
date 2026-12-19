@@ -30,5 +30,37 @@
     "wallets": "Wallets",
     "accessories": "Accessories",
     "other": "Other"
+  },
+  "stats": {
+    "total": "Total Reports",
+    "lost": "Lost Items",
+    "found": "Found Items",
+    "resolved": "Resolved"
+  },
+  "filters": {
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search by title, description, or location...",
+    "typeLabel": "Report Type",
+    "categoryLabel": "Category",
+    "statusLabel": "Status",
+    "allTypes": "All Types",
+    "allCategories": "All Categories",
+    "allStatuses": "All Statuses",
+    "clear": "Clear Filters"
+  },
+  "card": {
+    "reference": "Reference",
+    "category": "Category",
+    "location": "Location",
+    "eventDate": "Date",
+    "viewDetails": "View Details"
+  },
+  "timeline": {
+    "title": "Status History",
+    "empty": "No status updates recorded yet.",
+    "initialStatus": "Initial Report",
+    "changedTo": "to",
+    "noteLabel": "Note",
+    "dateLabel": "Updated at"
   }
 }

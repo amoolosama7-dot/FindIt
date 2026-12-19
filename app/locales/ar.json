@@ -30,5 +30,37 @@
     "wallets": "محافظ",
     "accessories": "إكسسوارات",
     "other": "أخرى"
+  },
+  "stats": {
+    "total": "إجمالي البلاغات",
+    "lost": "مفقودات",
+    "found": "موجودات",
+    "resolved": "تم التسليم"
+  },
+  "filters": {
+    "searchLabel": "البحث",
+    "searchPlaceholder": "ابحث في العنوان أو الوصف أو الموقع...",
+    "typeLabel": "نوع البلاغ",
+    "categoryLabel": "الفئة",
+    "statusLabel": "الحالة",
+    "allTypes": "جميع الأنواع",
+    "allCategories": "جميع الفئات",
+    "allStatuses": "جميع الحالات",
+    "clear": "مسح الفلاتر"
+  },
+  "card": {
+    "reference": "رمز المتابعة",
+    "category": "الفئة",
+    "location": "الموقع",
+    "eventDate": "التاريخ",
+    "viewDetails": "عرض التفاصيل"
+  },
+  "timeline": {
+    "title": "سجل متابعة الحالة",
+    "empty": "لا توجد تحديثات مسجلة في سجل الحالة حتى الآن.",
+    "initialStatus": "بلاغ جديد",
+    "changedTo": "إلى",
+    "noteLabel": "ملاحظة",
+    "dateLabel": "وقت التحديث"
   }
 }
