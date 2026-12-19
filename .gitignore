@@ -1,0 +1,8 @@
+node_modules
+.nuxt
+.output
+.env
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+

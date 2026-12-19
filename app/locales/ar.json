@@ -1,0 +1,34 @@
+{
+  "app": {
+    "name": "FindIt",
+    "tagline": "نظام إدارة المفقودات والموجودات",
+    "welcomeTitle": "مرحباً بك في FindIt",
+    "welcomeSubtitle": "منصة بسيطة ومتكاملة للإبلاغ عن الأغراض المفقودة والموجودات ومتابعة حالتها بشفافية.",
+    "footer": "FindIt — نظام إدارة المفقودات والموجودات (MVP)"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "newReport": "نشر بلاغ",
+    "switchLanguage": "English",
+    "switchLanguageAria": "التبديل إلى اللغة الإنجليزية"
+  },
+  "types": {
+    "lost": "مفقود",
+    "found": "موجود"
+  },
+  "statuses": {
+    "open": "مفتوح",
+    "in_progress": "قيد المتابعة",
+    "resolved": "تم التسليم",
+    "closed": "مغلق"
+  },
+  "categories": {
+    "electronics": "إلكترونيات",
+    "documents": "وثائق",
+    "keys": "مفاتيح",
+    "bags": "حقائب",
+    "wallets": "محافظ",
+    "accessories": "إكسسوارات",
+    "other": "أخرى"
+  }
+}

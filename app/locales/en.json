@@ -1,0 +1,34 @@
+{
+  "app": {
+    "name": "FindIt",
+    "tagline": "Lost & Found Management System",
+    "welcomeTitle": "Welcome to FindIt",
+    "welcomeSubtitle": "A simple, integrated platform to report lost or found items and track their status transparently.",
+    "footer": "FindIt — Lost & Found Management System (MVP)"
+  },
+  "nav": {
+    "home": "Home",
+    "newReport": "New Report",
+    "switchLanguage": "العربية",
+    "switchLanguageAria": "Switch to Arabic"
+  },
+  "types": {
+    "lost": "Lost",
+    "found": "Found"
+  },
+  "statuses": {
+    "open": "Open",
+    "in_progress": "In Progress",
+    "resolved": "Resolved",
+    "closed": "Closed"
+  },
+  "categories": {
+    "electronics": "Electronics",
+    "documents": "Documents",
+    "keys": "Keys",
+    "bags": "Bags",
+    "wallets": "Wallets",
+    "accessories": "Accessories",
+    "other": "Other"
+  }
+}
