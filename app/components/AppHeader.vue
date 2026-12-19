@@ -18,6 +18,10 @@ const { t, toggleLocale } = useI18n()
           {{ t('nav.home') }}
         </NuxtLink>
 
+        <NuxtLink to="/items/new" class="btn btn--primary">
+          {{ t('nav.newReport') }}
+        </NuxtLink>
+
         <button
           type="button"
           class="btn btn--outline"
