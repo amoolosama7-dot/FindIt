@@ -219,7 +219,7 @@ export function validateItemIdentifier(identifier: unknown): string | number {
     })
   }
 
-  if (/^\d+$/.test(trimmed)) {
+  if (/^-?\d+$/.test(trimmed)) {
     const numericId = Number(trimmed)
     if (!Number.isSafeInteger(numericId) || numericId <= 0) {
       throw createAppError(400, 'VALIDATION_ERROR', 'Invalid item identifier', {
