@@ -91,3 +91,25 @@ export interface ItemDetails {
   item: Item
   history: StatusHistoryEntry[]
 }
+
+export interface CreateItemInput {
+  type: ItemType
+  title: string
+  category: ItemCategory
+  description: string
+  location: string
+  event_date: string
+  reporter_name: string
+  contact_info: string
+}
+
+export interface CreateItemResponse {
+  item: Item
+  manage_token: string
+}
+
+export interface UpdateItemStatusInput {
+  status: ItemStatus
+  manage_token: string
+  note: string | null
+}
