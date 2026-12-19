@@ -62,5 +62,42 @@
     "changedTo": "to",
     "noteLabel": "Note",
     "dateLabel": "Updated at"
+  },
+  "newReport": {
+    "title": "Submit a New Report",
+    "subtitle": "Provide details about the lost or found item so others can search for it and contact you.",
+    "backHome": "Back to Home"
+  },
+  "form": {
+    "type": "Report Type",
+    "title": "Item Title",
+    "titlePlaceholder": "e.g., Black leather wallet or car keys",
+    "category": "Category",
+    "selectCategory": "Select a category",
+    "description": "Description & Identifying Details",
+    "descriptionPlaceholder": "Describe color, size, or any distinguishing marks...",
+    "location": "Location",
+    "locationPlaceholder": "e.g., Main Building - 2nd Floor",
+    "eventDate": "Date Lost or Found",
+    "reporterName": "Reporter Name",
+    "reporterNamePlaceholder": "Your name",
+    "contactInfo": "Contact Information",
+    "contactInfoPlaceholder": "Phone number or email address",
+    "submit": "Publish Report",
+    "submitting": "Publishing...",
+    "requiredError": "This field is required.",
+    "maxLengthError": "Maximum character limit exceeded.",
+    "invalidDateError": "Please enter a valid date in YYYY-MM-DD format.",
+    "submitError": "Failed to publish the report. Please review your input and try again.",
+    "successTitle": "Report Published Successfully",
+    "successSubtitle": "Save your reference code and management token below:",
+    "referenceCodeLabel": "Reference Code",
+    "manageTokenLabel": "Management Token (Shown Once)",
+    "manageTokenWarning": "Important: Save this management token in a safe place now. It will not be shown again and cannot be recovered later, and you will need it to update the report status.",
+    "copyToken": "Copy Token",
+    "copiedToken": "Copied",
+    "copyFailed": "Automatic copy failed. Please copy the token manually.",
+    "viewReport": "View Report",
+    "createAnother": "Publish Another Report"
   }
 }
